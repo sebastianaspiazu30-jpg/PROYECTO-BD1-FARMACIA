@@ -1,0 +1,21 @@
+# Entorno virtual (cada quien lo crea con: python3 -m venv venv)
+venv/
+.venv/
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+
+# macOS / Windows
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Generados por la app
+data/errores.log
+backups/*.db
+
+# Ejecutable de PyInstaller
+build/
+dist/
+*.spec

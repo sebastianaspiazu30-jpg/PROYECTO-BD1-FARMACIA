@@ -1,0 +1,12 @@
+# Etapa 1: no se necesita ninguna dependencia externa todavía.
+# sqlite3, hashlib y tkinter vienen incluidos con Python.
+
+# Etapa 2:
+customtkinter
+
+# Etapa 8 (reportes: exportar a Excel y PDF; CSV no necesita librería):
+openpyxl
+reportlab
+
+# Opcional (solo si quieres empaquetar la app):
+# pyinstaller
