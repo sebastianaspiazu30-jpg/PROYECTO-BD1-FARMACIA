@@ -1,14 +1,3 @@
--- =====================================================================
--- ESQUEMA DE BASE DE DATOS - FARMACIA LAUREN
--- =====================================================================
--- Este archivo une el modelo académico (DER con LOTE y CLIENTE/fiado)
--- con las tablas pedidas en el prompt de la app real (usuarios, roles,
--- auditoria, movimientos_inventario, cajas).
---
--- Convención: todas las llaves primarias se llaman id_<tabla_singular>.
--- =====================================================================
-
--- ---------- SEGURIDAD Y USUARIOS ----------
 
 CREATE TABLE IF NOT EXISTS roles (
     id_rol      INTEGER PRIMARY KEY AUTOINCREMENT,
